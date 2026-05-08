@@ -1,0 +1,22 @@
+.group-input
+    display: flex
+    flex-direction: column
+    gap: 2px
+
+    label
+        font-size: 0.9rem
+        color: var(--surface-600)
+
+    input, select
+        padding: 0.5rem
+        border: none
+        border-bottom: 1px solid var(--surface-300)
+        background: var(--surface-50)
+
+        &:invalid:focus,&:user-invalid
+            border-color: var(--red-500)
+
+    &:focus-within
+        input, select
+            border-color: var(--primary-500)
+            background: var(--surface-100)

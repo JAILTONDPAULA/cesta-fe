@@ -1,0 +1,202 @@
+.content-page
+    max-width: 1100px
+    margin: 0 auto
+    padding: 1rem 0
+    display: grid
+    grid-template-rows: auto auto 1fr
+    gap: 1rem
+    height: calc(100vh - 51px)
+    @media screen and ( max-width: 768px )
+        padding: .5rem
+
+
+    .header-page
+        display: flex
+        align-items: center
+        gap: 1rem
+
+        @media screen and ( max-width: 768px )
+            padding: 0.5rem
+
+
+        a
+            width: 28px
+            height: 28px
+            background: var(--primary-500)
+            color: white
+            display: flex
+            justify-content: center
+            align-items: center
+            border-radius: 4px
+            transition: background 0.3s ease
+            font-size: 1.2rem
+
+        i
+            font-size: 1.2rem
+
+        h1
+            font-size: 1.2rem
+            color: var(--primary-700)
+            margin-bottom: 0.5rem
+            font-weight: 600
+            position: relative
+
+            &::after
+                content: ''
+                position: absolute
+                bottom: -5px
+                left: 0
+                width: 50px
+                height: 3px
+                background: var(--primary-500)
+                border-radius: 2px
+
+    .actions-pages
+        display: flex
+        align-items: center
+        gap: 1rem
+
+        button
+            background: var(--primary-500)
+            color: white
+            border: none
+            padding: 0.5rem 1rem
+            border-radius: 4px
+            cursor: pointer
+            transition: background 0.3s ease
+
+            &:hover
+                background: var(--primary-600)
+
+    .categorias
+        background: white
+        border-radius: 8px
+        padding: 1rem
+        display: grid
+        grid-template-rows: auto 1fr
+        overflow: hidden
+
+        h2
+            font-size: 1rem
+            margin-bottom: 1rem
+            color: var(--primary-500)
+            font-weight: 400
+            border-bottom: 1px solid var(--primary-300)
+            padding-bottom: 0.5rem
+
+        .lista
+            display: grid
+            grid-template-columns: repeat(4, 1fr)
+            gap: 1rem
+            overflow-y: auto
+            align-content: start
+
+            @media screen and ( max-width: 768px )
+                grid-template-columns: repeat(1, 1fr)
+
+
+            .categoria
+                border: 1px solid var(--surface-300)
+                border-radius: 4px
+                padding: 0.5rem
+                display: grid
+                grid-template-columns: auto 1fr auto
+                align-items: center
+                gap: 0.5rem
+                cursor: pointer
+                transition: border-color 0.3s ease
+
+                &:hover
+                    border-color: var(--primary-500)
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1)
+
+                    i
+                        color: var(--primary-500)
+
+                >i
+                    font-size: 1.5rem
+                    color: var(--surface-500)
+                    width: 20px
+                    height: 20px
+                    background: var(--primary-100)
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    border-radius: 50%
+                    margin-right: 1rem
+
+                span
+                    font-size: 0.9rem
+                    color: var(--surface-600)
+
+                .acoes
+                    display: flex
+                    gap: 0.5rem
+
+                    button
+                        background: #0000
+                        border: none
+                        cursor: pointer
+
+                    i
+                        font-size: 1.2rem
+                        color: var(--surface-500)
+                        transition: color 0.3s ease
+
+                        &:hover
+                            color: var(--primary-500)
+
+                    *:last-child i:hover
+                        color: var(--red-500)
+
+#dialog-create
+    .content-dialog
+        display: grid
+        grid-template-rows: auto 1fr
+    .icons
+        display: grid
+        grid-template-rows: auto 1fr
+        overflow-y: auto
+
+        >p
+            display: flex
+            justify-content: space-between
+            align-items: center
+            color: var(--primary-900)
+            font-size: 1rem
+            padding: 1rem 0
+
+            i
+                background: var(--primary-500)
+                color: white
+                width: 30px
+                height: 30px
+                display: flex
+                justify-content: center
+                align-items: center
+                border-radius: 4px
+                font-size: 1.2rem
+                transition: color 0.3s ease
+
+        .icones
+            display: grid
+            grid-template-columns: repeat(5, 1fr)
+            gap: 0.5rem
+            overflow-y: auto
+
+            div
+                background: var(--surface-100)
+                padding: 0.5rem
+                border-radius: 4px
+                display: flex
+                justify-content: center
+                align-items: center
+                cursor: pointer
+                transition: background 0.3s ease
+
+                &:hover
+                    background: var(--primary-100)
+
+                i
+                    color: var(--primary-500)
+

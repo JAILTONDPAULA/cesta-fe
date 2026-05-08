@@ -1,0 +1,118 @@
+@keyframes show
+    0%
+        transform: translateX(-100%)
+        opacity: 0
+    100%
+        opacity: 1
+        transform: translateX(0)
+@keyframes hide
+    0%
+        opacity: 1
+        transform: translateX(0)
+    100%
+        transform: translateX(-100%)
+        opacity: 0
+
+
+.container-dialog
+    position: fixed
+    top: 0
+    left: 0
+    width: 100%
+    height: 100%
+    background: rgba(0, 0, 0, 0.5)
+    display: flex
+    align-items: center
+    justify-content: center
+    z-index: 10
+    transition: all 0.3s ease
+    animation: show 0.3s ease forwards
+
+    &.close
+        animation: hide 0.3s ease forwards
+
+
+    form
+        background: white
+        border-radius: 8px
+        min-width: 300px
+        max-width: 600px
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1)
+        overflow: hidden
+        @media screen and ( max-width: 768px )
+            width: 90%
+
+
+        .header-page
+            color: var(--surface-800)
+            padding: 1rem
+            font-size: 1.25rem
+            font-weight: 500
+            display: flex
+            align-items: center
+            gap: 0.5rem
+            justify-content: space-between
+            border-bottom: 1px solid var(--surface-200)
+
+            h2
+                font-size: 1.1rem
+                font-weight: 500
+
+            i
+                color: var(--surface-300)
+                cursor: pointer
+                transition: color 0.3s ease
+                font-size: 1rem
+
+                &:hover
+                    color: var(--red-500)
+
+        .content-dialog
+            padding: 1rem
+            max-height: 450px
+            overflow-y: auto
+
+        .footer-dialog
+            padding: 1rem
+            border-top: 1px solid var(--surface-200)
+            display: flex
+            justify-content: flex-end
+            gap: 0.5rem
+
+            button
+                color: var(--surface-600)
+                border: none
+                padding: 0.2em 1rem
+                border-radius: 4px
+                cursor: pointer
+                transition: background 0.3s ease
+
+                &:hover
+                    background: var(--surface-200)
+                &[type="submit"]
+                    background: var(--primary-500)
+                    color: white
+
+                    &:hover
+                        background: var(--primary-600)
+
+        &.sucesso
+            .header-page,
+            .footer-dialog
+                border-color: var(--green-500)
+            .footer-dialog
+                button[type="submit"]
+                    background: var(--green-500)
+
+                    &:hover
+                        background: var(--green-600)
+        &.error
+            .header-page,
+            .footer-dialog
+                border-color: var(--red-500)
+            .footer-dialog
+                button[type="submit"]
+                    background: var(--red-500)
+
+                    &:hover
+                        background: var(--red-600)

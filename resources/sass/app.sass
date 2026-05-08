@@ -1,0 +1,94 @@
+@use './layout/color.sass'      as *;
+@use './layout/header.sass'     as *;
+@use './layout/preload.sass'    as *;
+@use './layout/groupInput.sass' as *;
+@keyframes girar
+    from
+        transform: rotate(0deg)
+    to
+        transform: rotate(360deg)
+*
+    font-family: 'Poppins', sans-serif
+    margin: 0
+    padding: 0
+    box-sizing: border-box
+    outline: none
+
+a
+    text-decoration: none
+    color: inherit
+
+.background
+    background: linear-gradient(135deg, var(--primary-100), var(--primary-300))
+    position: fixed
+    inset: 0
+    overflow: hidden
+    z-index: -1
+    user-select: none
+    // @media screen and ( max-width: 768px )
+    //     height: 100vh
+
+    >div
+        border-radius: 8px
+        background: var(--primary-300)
+        width: 200px
+        height: 200px
+        position: absolute
+        &.cube-one
+            top: -1%
+            left: 0
+            animation: girar 8s linear infinite
+            opacity: 0.4
+            @media screen and ( max-width: 768px )
+                top: 10%
+                width: 120px
+                height: 120px
+
+        &.cube-two
+            top: 15%
+            right: 8%
+            width: 120px
+            height: 120px
+            animation: girar 12s linear infinite reverse
+            opacity: 0.3
+            @media screen and ( max-width: 768px )
+                top: 25%
+                width: 80px
+                height: 80px
+
+
+        &.cube-three
+            bottom: 10%
+            left: 12%
+            width: 160px
+            height: 160px
+            animation: girar 15s linear infinite
+            opacity: 0.35
+            @media screen and ( max-width: 768px )
+                bottom: 0%
+                left: 0%
+                width: 80px
+                height: 80px
+
+
+        &.cube-four
+            bottom: 20%
+            right: 5%
+            width: 80px
+            height: 80px
+            animation: girar 6s linear infinite reverse
+            opacity: 8
+
+        &.cube-five
+            top: 45%
+            left: 45%
+            width: 100px
+            height: 100px
+            animation: girar 20s linear infinite
+            opacity: 0.2
+            @media screen and ( max-width: 768px )
+                left: 20%
+                width: 70px
+                height: 70px
+
+

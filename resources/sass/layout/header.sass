@@ -1,0 +1,90 @@
+@keyframes leng
+    0%
+        width: 0px
+    100%
+        width: 180px
+header
+    position: sticky
+    top: 0
+    width: 100%
+    border-bottom: 1px solid var(--surface-200)
+    background: white
+    z-index: 2
+
+    .content-header
+        max-width: 1100px
+        margin: 0 auto
+        padding: 0 1rem
+        display: flex
+        align-items: center
+        justify-content: space-between
+        height: 50px
+
+        @media screen and ( max-width: 768px )
+            padding: 0 .5rem
+
+
+        .logo
+            display: flex
+            align-items: center
+            gap: 10px
+            font-size: 1.2rem
+
+            label
+                display: flex
+                justify-content: center
+                align-items: center
+                width: 30px
+                height: 30px
+                cursor: pointer
+                transition: background 0.3s ease
+                background: var(--primary-50)
+                color: var(--primary-600)
+                border-radius: 4px
+                font-size: 1.2rem
+
+                &:hover
+                    background: var(--primary-100)
+
+            span
+                height: fit-content
+                overflow: hidden
+                transition: width 0.3s ease
+                animation: leng 1s ease forwards
+                display: flex
+
+                svg
+
+        .data-user
+            display: flex
+            align-items: center
+            gap: 15px
+
+            .infos
+                display: flex
+                flex-direction: column
+                align-items: flex-end
+                font-size: 0.9rem
+                @media screen and ( max-width: 768px )
+                    display: none
+
+                span
+                    font-family: 'Roboto Mono', monospace
+                    font-weight: 300
+                    color: var(--surface-600)
+                span:first-child
+                    font-weight: 500
+            button
+                width: 24px
+                height: 24px
+                display: flex
+                justify-content: center
+                align-items: center
+                background: var(--red-50)
+                border: none
+                border-radius: 4px
+                color: var(--red-600)
+                cursor: pointer
+                transition: background 0.3s ease
+                &:hover
+                    background: var(--red-100)
